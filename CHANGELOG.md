@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/nalanns/ee471-week11/compare/v1.0.1...v1.1.0) (2026-12-07)
+
+### Features
+
+* Readme file changed feature. ([5cefd98](https://github.com/nalanns/ee471-week11/commit/5cefd98cfcf62fd9117382527931590ad0cd925b))
+
 ## [1.0.1](https://github.com/nalanns/ee471-week11/compare/v1.0.0...v1.0.1) (2026-12-07)
 
 ### Bug Fixes
