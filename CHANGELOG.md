@@ -1,3 +1,11 @@
+## [2.0.0](https://github.com/nalanns/ee471-week11/compare/v1.1.0...v2.0.0) (2026-12-07)
+
+### ⚠ BREAKING CHANGES
+
+* Readme file changed major.
+
+* Merge pull request [#3](https://github.com/nalanns/ee471-week11/issues/3) from nalanns/break/readme-file-changed ([5aa4807](https://github.com/nalanns/ee471-week11/commit/5aa4807cf2aceb140dd56f25d026d51c0ec4ca0a))
+
 ## [1.1.0](https://github.com/nalanns/ee471-week11/compare/v1.0.1...v1.1.0) (2026-12-07)
 
 ### Features
