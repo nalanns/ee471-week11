@@ -1,0 +1,3 @@
+# EE 471 Week 11
+
+Django polls backend with semantic versioning, lint checks and local deployment through GitHub Actions.
