@@ -1,3 +1,9 @@
+## [2.1.0](https://github.com/nalanns/ee471-week11/compare/v2.0.0...v2.1.0) (2026-12-07)
+
+### Features
+
+* improve polls page design ([284ac0f](https://github.com/nalanns/ee471-week11/commit/284ac0f33fee8e52158f0d1fbe5ac0584001a000))
+
 ## [2.0.0](https://github.com/nalanns/ee471-week11/compare/v1.1.0...v2.0.0) (2026-12-07)
 
 ### ⚠ BREAKING CHANGES
