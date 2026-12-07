@@ -1,0 +1,42 @@
+name: CD Localhost
+
+on:
+  workflow_run:
+    workflows: ["CI Semantic Versioning"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: self-hosted
+    steps:
+      - name: Pull latest code
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          clean: false
+
+      - name: Install dependencies
+        run: |
+          python --version
+          python -m pip install -r requirements.txt
+
+      - name: Stop previous instance
+        run: |
+          pkill -f "manage.py runserver" || true
+          sleep 2
+
+      - name: Launch new version
+        working-directory: djangotutorial
+        run: |
+          python manage.py migrate
+          RUNNER_TRACKING_ID="" python manage.py runserver 8000 --noreload > server.log 2>&1 < /dev/null &
+
+      - name: Check deployment
+        run: |
+          curl --fail --silent --show-error --retry 10 --retry-delay 1 --retry-connrefused http://127.0.0.1:8000/polls/
+          echo "Deployed version: $(cat VERSION)"
