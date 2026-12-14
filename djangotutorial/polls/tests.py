@@ -69,6 +69,23 @@ class QuestionIndexViewTests(TestCase):
         )
 
 
+class HelloApiTests(TestCase):
+    def test_hello_with_name(self):
+        response = self.client.get("/api/hello/?name=Ali")
+        self.assertEqual(response.status_code, 200)
+        self.assertJSONEqual(response.content, {"message": "Hello, Ali!"})
+
+    def test_hello_without_name(self):
+        response = self.client.get("/api/hello/")
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name parameter is required"})
+
+    def test_hello_with_empty_name(self):
+        response = self.client.get("/api/hello/?name=")
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name parameter is required"})
+
+
 class QuestionDetailViewTests(TestCase):
     def test_future_question(self):
         future_question = create_question(question_text="Future question.", days=5)
