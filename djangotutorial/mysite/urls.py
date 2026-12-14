@@ -17,8 +17,7 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import include, path
-
-from djangotutorial.polls.views import hello_view
+from polls.views import hello_view
 
 urlpatterns = [
     path("polls/", include("polls.urls")),
