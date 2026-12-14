@@ -1,3 +1,13 @@
+## [2.3.0](https://github.com/nalanns/ee471-week11/compare/v2.2.0...v2.3.0) (2026-12-14)
+
+### Features
+
+* add hello api endpoint ([75b4dfb](https://github.com/nalanns/ee471-week11/commit/75b4dfb3e0b9b3d2a231a164738c69339260d2e5))
+
+### Bug Fixes
+
+* correct hello view import path ([3303d77](https://github.com/nalanns/ee471-week11/commit/3303d770564a10ef29976b4eca8c2c4298ac679b))
+
 ## [2.2.0](https://github.com/nalanns/ee471-week11/compare/v2.1.0...v2.2.0) (2026-12-14)
 
 ### Features
