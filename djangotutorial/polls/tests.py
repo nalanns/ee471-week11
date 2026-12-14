@@ -28,6 +28,14 @@ class HelloAPITests(TestCase):
         self.assertEqual(response.status_code, 400)
         self.assertJSONEqual(response.content, {"error": "name parameter is required"})
 
+    def test_hello_api_post_method(self):
+        response = self.client.post(reverse("hello_api"))
+        self.assertEqual(response.status_code, 405)
+
+    def test_hello_api_post_with_name(self):
+        response = self.client.post(reverse("hello_api"), {"name": "Ali"})
+        self.assertEqual(response.status_code, 405)
+
 
 class QuestionModelTests(TestCase):
     def test_was_published_recently_with_future_question(self):
