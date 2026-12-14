@@ -7,6 +7,28 @@ from django.utils import timezone
 from .models import Question
 
 
+class HelloAPITests(TestCase):
+    def test_hello_api_with_name(self):
+        response = self.client.get(reverse("hello_api"), {"name": "Ali"})
+        self.assertEqual(response.status_code, 200)
+        self.assertJSONEqual(response.content, {"message": "Hello, Ali!"})
+
+    def test_hello_api_without_name(self):
+        response = self.client.get(reverse("hello_api"))
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name parameter is required"})
+
+    def test_hello_api_with_empty_name(self):
+        response = self.client.get(reverse("hello_api"), {"name": ""})
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name parameter is required"})
+
+    def test_hello_api_with_whitespace_name(self):
+        response = self.client.get(reverse("hello_api"), {"name": "   "})
+        self.assertEqual(response.status_code, 400)
+        self.assertJSONEqual(response.content, {"error": "name parameter is required"})
+
+
 class QuestionModelTests(TestCase):
     def test_was_published_recently_with_future_question(self):
         time = timezone.now() + datetime.timedelta(days=30)
