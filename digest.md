@@ -27,4 +27,4 @@ Build my daily tech digest from the last 24 hours. My interests: (1) generative 
 
 ## What changed after the first run
 
-The first digest included a Cloudflare CLI launch I don't use and an off-topic math LLM paper, so I added skip rules for vendor launches outside my stack and for loosely matching items (plus a stricter date check and a search budget); in the second run both items were gone and every item matched my stack.
+The first digest included a HashiCorp CI security notice for tools I don't use and loosely related papers (low-light raw image denoising, latent knowledge in foundation models), so I added skip rules for vendor/platform items outside my stack and for loosely matching items (plus a stricter date check and a search budget); in the second run those items were gone.
