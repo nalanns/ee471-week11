@@ -1,3 +1,13 @@
+## [2.2.0](https://github.com/nalanns/ee471-week11/compare/v2.1.0...v2.2.0) (2026-12-14)
+
+### Features
+
+* add hello api endpoint ([74e84c9](https://github.com/nalanns/ee471-week11/commit/74e84c9aeb56f6ed411c155b16107c7c396d8f89))
+
+### Bug Fixes
+
+* restrict hello api to GET ([39ef5c9](https://github.com/nalanns/ee471-week11/commit/39ef5c95a38dc90476fccef3ccd387dc5fe6fc2c))
+
 ## [2.1.0](https://github.com/nalanns/ee471-week11/compare/v2.0.0...v2.1.0) (2026-12-07)
 
 ### Features
