@@ -1,20 +1,11 @@
 from django.db.models import F
-from django.http import HttpResponseRedirect, JsonResponse
+from django.http import HttpResponseRedirect
 from django.shortcuts import get_object_or_404, render
 from django.urls import reverse
 from django.utils import timezone
 from django.views import generic
-from django.views.decorators.http import require_GET
 
 from .models import Choice, Question
-
-
-@require_GET
-def hello_api(request):
-    name = request.GET.get("name", "").strip()
-    if not name:
-        return JsonResponse({"error": "name parameter is required"}, status=400)
-    return JsonResponse({"message": f"Hello, {name}!"})
 
 
 class IndexView(generic.ListView):
